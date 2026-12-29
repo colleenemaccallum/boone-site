@@ -3,31 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Boone: a cozy to-do list app, one task at a time</title>
-<meta name="description" content="A free, cozy to-do list for your phone. Each task has its own picture. Plan your day, and break big tasks into small steps.">
+<title>Boone: a cozy daily planner, one task at a time</title>
+<meta name="description" content="A free, cozy daily planner for your phone. Plan your day one task at a time, break big tasks into small steps, and earn shells for your cabin on the dock.">
 <link rel="canonical" href="https://getboone.app/">
-<meta property="og:title" content="Boone: a cozy harbor for your to-dos">
-<meta property="og:description" content="A free, cozy to-do list for your phone. Each task has its own picture. Plan your day, and break big tasks into small steps.">
+<meta property="og:title" content="Boone: a cozy planner for your day">
+<meta property="og:description" content="A free, cozy daily planner for your phone. Plan your day one task at a time, break big tasks into small steps, and earn shells for your cabin on the dock.">
 <meta property="og:image" content="https://getboone.app/img/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://getboone.app/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Boone: a cozy harbor for your to-dos">
-<meta name="twitter:description" content="A free, cozy to-do list for your phone. Each task has its own picture. Plan your day, and break big tasks into small steps.">
+<meta name="twitter:title" content="Boone: a cozy planner for your day">
+<meta name="twitter:description" content="A free, cozy daily planner for your phone. Plan your day one task at a time, break big tasks into small steps, and earn shells for your cabin on the dock.">
 <meta name="twitter:image" content="https://getboone.app/img/share.png">
 <link rel="icon" href="favicon.png">
 <link rel="preload" href="fonts/fraunces-soft.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/app/hero-dock.webp" as="image">
-<link rel="stylesheet" href="fonts.css?v=1798550000">
-<link rel="stylesheet" href="site.css?v=1798550000">
+<link rel="stylesheet" href="fonts.css?v=1798560000">
+<link rel="stylesheet" href="site.css?v=1798560000">
 <script type="application/ld+json">
 [
  {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Boone",
-  "description": "A free, cozy to-do list for your phone. Each task has its own picture. Plan your day, and break big tasks into small steps.",
+  "description": "A free, cozy daily planner for your phone. Plan your day one task at a time, break big tasks into small steps, and earn shells for your cabin on the dock.",
   "url": "https://getboone.app/",
   "operatingSystem": "iOS",
   "applicationCategory": "ProductivityApplication",
@@ -67,23 +67,42 @@
 </header>
 <section class="hero">
   <div class="hero-words">
-    <h1>A Cozy Harbor for Your To-Dos.</h1>
-    <p class="sub">One task at a time. Miss a day? It's all good here.</p>
+    <h1>A Cozy Planner for Your Day.</h1>
+    <p class="sub">Plan your week. Do one task at a time. Miss a day? It's all good here.</p>
     <div class="actions">
       <a class="store" href="/test.html" data-goatcounter-click="tap-help-test"><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="14" height="26" rx="3.5"/><path d="M14 7h4"/></svg><span>Help Test on iPhone</span></a>
       <a class="store soon" href="#crew" aria-label="Android, coming soon. Get launch news."><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M4 24a12 12 0 0 1 24 0z"/><path stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M9 10.5 6.5 6.5M23 10.5l2.5-4"/><circle cx="11" cy="18.5" r="1.7" fill="#fff"/><circle cx="21" cy="18.5" r="1.7" fill="#fff"/></svg><span>Android Coming Soon</span></a>
     </div>
   </div>
-  <div class="phone"><img src="img/app/today.webp" alt="Boone's Today page: Boone on his dock over a short list of tasks for morning, afternoon and evening" width="640" height="1387" fetchpriority="high"></div>
+  <div class="phone"><img src="img/app/planner.webp" alt="Boone's Planner: a week in December, with Tuesday's tasks sorted into morning, afternoon and evening" width="640" height="1387" fetchpriority="high"></div>
 </section>
 </div>
 
 <main>
-<section class="wrap center" id="crew-talk">
-  <h2>Meet the Crew.</h2>
-  <p class="lead">Tap someone to say hello.</p>
-  <div class="crew-pick" role="tablist" aria-label="The crew" id="crew-pick"></div>
-  <div class="crew-card panel" id="crew-card" role="tabpanel" aria-label="About this crew member" aria-live="polite"></div>
+<section class="wrap center" id="planner">
+  <h2>Plan as Much or as Little as You Like.</h2>
+  <p class="lead">Put a task on any day. Start with over 1,000 ready-made tasks, or make your own.</p>
+  <div class="shots two">
+    <div class="shot"><div class="art panel"><img src="img/app/chart-steps.webp" alt="Laundry split into five small steps, with buttons for Bigger Steps, Just Right and Tiny Steps" width="700" height="788" loading="lazy"></div><h3>Big Task? Chart Steps</h3><p>It splits a task into small steps, as big or as tiny as you like.</p></div>
+    <div class="shot"><div class="art panel smaller">
+      <div class="row"><img src="img/app/task-shower.webp" alt="" width="229" height="240" loading="lazy"><span>Shower</span></div>
+      <p class="or">or</p>
+      <div class="row picked"><img src="img/app/task-put-on-clean-clothes.webp" alt="" width="240" height="234" loading="lazy"><span>Wipes and Fresh Clothes<small>Counts as Shower</small></span></div>
+    </div><h3>Hard Day? Go Smaller</h3><p>Some everyday tasks, like Shower, have a smaller version that still counts.</p></div>
+  </div>
+  <ul class="tiles three">
+      <li class="panel"><span class="trio"><img src="img/app/task-make-bed.webp" alt="" loading="lazy"><img src="img/app/task-brush-teeth.webp" alt="" loading="lazy"><img src="img/app/task-coffee.webp" alt="" loading="lazy"></span><h3>Routines</h3><p>Save today's tasks as a Routine, and they come back in one tap.</p></li>
+      <li class="panel"><img src="img/app/icon-crates.webp" alt="" width="192" height="192" loading="lazy"><h3>Smart Stacks</h3><p>Boone learns what you like and helps plan your day. You can turn it off.</p></li>
+      <li class="panel"><img src="img/app/icon-clear.webp" alt="" loading="lazy"><h3>Clear the Decks</h3><p>Type what's on your mind, and it's sorted into tasks for you.</p></li>
+  </ul>
+</section>
+
+<section class="alive center" id="harbor">
+  <h2>Then There&rsquo;s the Harbor.</h2>
+  <p class="lead">Your planner comes with a dock, and it's linked to your real weather. Snow at your house, snow on the hills. Just add your ZIP code.</p>
+  <div class="light" role="group" aria-label="Weather and light on the dock"><button data-light="day" aria-pressed="false">Day</button><button data-light="sunset" aria-pressed="true">Sunset</button><button data-light="cloudy" aria-pressed="false">Cloudy</button><button data-light="snow" aria-pressed="false">Snow</button><button data-light="night" aria-pressed="false">Night</button></div>
+  <div class="walk" id="walk" tabindex="0" role="region" aria-label="The whole dock, from Clem's Shop to the Ferris wheel. Scroll sideways to walk it."><div class="strip"><img src="img/app/dock-sunset.webp" alt="" width="6335" height="766" loading="lazy" draggable="false"></div></div>
+  <p class="walk-hint">Slide sideways to walk the dock.</p>
 </section>
 
 <section class="wrap photo" id="photo">
@@ -96,38 +115,17 @@
   <div class="passport panel"><img id="photo-img" src="img/app/passport-1.webp" alt="A Passport cover with a drawn photo, a name, a home port and a ship name" width="900" height="703" loading="lazy"></div>
 </section>
 
-<section class="wrap center" id="how">
-  <h2>Your Tasks.</h2>
+<section class="wrap center" id="extras">
+  <h2>And the Little Extras.</h2>
   <div class="shots">
-    <div class="shot"><div class="art panel"><img src="img/app/chart-steps.webp" alt="Laundry split into five small steps, with buttons for Bigger Steps, Just Right and Tiny Steps" width="700" height="788" loading="lazy"></div><h3>Big Task? Chart Steps</h3><p>It splits a task into small steps, as big or as tiny as you like.</p></div>
-    <div class="shot"><div class="art panel smaller">
-      <div class="row"><img src="img/app/task-shower.webp" alt="" width="229" height="240" loading="lazy"><span>Shower</span></div>
-      <p class="or">or</p>
-      <div class="row picked"><img src="img/app/task-put-on-clean-clothes.webp" alt="" width="240" height="234" loading="lazy"><span>Wipes and Fresh Clothes<small>Counts as Shower</small></span></div>
-    </div><h3>Hard Day? Go Smaller</h3><p>Some everyday tasks, like Shower, have a smaller version that still counts.</p></div>
-    <div class="shot"><div class="art panel"><img src="img/app/shop.webp" alt="Clem behind the counter of his shop, with a sticker chart on the wall" width="700" height="787" loading="lazy"></div><h3>Finish a Task, Earn Shells</h3><p>Spend them at Clem's Shop on things for your cabin. Shells are never for sale.</p></div>
+    <div class="shot"><div class="art panel"><img src="img/app/shop.webp" alt="Clem behind the counter of his shop, with a sticker chart on the wall" width="700" height="787" loading="lazy"></div><h3>Clem&rsquo;s Shop</h3><p>Finish a task, earn shells, and spend them here. Shells are never for sale.</p></div>
+    <div class="shot"><div class="art panel"><img src="img/app/cabin.webp" alt="A small wooden cabin with a round window, a shelf and a striped rug" width="640" height="806" loading="lazy"></div><h3>Your Cabin</h3><p>Make it yours with things from Clem's Shop.</p></div>
+    <div class="shot"><div class="art panel"><img src="img/app/quiet.webp" alt="A rowboat resting on calm water beside a boathouse" width="640" height="806" loading="lazy"></div><h3>A Quiet Minute</h3><p>Breathe with the boat for a minute.</p></div>
   </div>
-  <p class="note">Over 1,000 ready-made tasks, or make your own. Or type what's on your mind into Clear the Decks, and it's sorted into tasks for you.</p>
-</section>
-
-<section class="alive center" id="harbor">
-  <h2>A Harbor That&rsquo;s Alive.</h2>
-  <p class="lead">Add your ZIP code and the dock gets your own sunrise, sunset and weather.</p>
-  <div class="light" role="group" aria-label="Day or night on the dock"><button data-light="day" aria-pressed="false">Day</button><button data-light="night" aria-pressed="true">Night</button></div>
-  <div class="walk" id="walk" tabindex="0" role="region" aria-label="The whole dock, from Clem's Shop to the Ferris wheel. Scroll sideways to walk it."><div class="strip"><img src="img/app/dock-day.webp" alt="" width="6948" height="721" loading="lazy" draggable="false"><img class="night" src="img/app/dock-night.webp" alt="" width="6948" height="721" loading="lazy" draggable="false"></div></div>
-  <p class="walk-hint">Slide sideways to walk the dock.</p>
-  <div class="wrap" style="padding-bottom:0">
-    <div class="shots two" style="margin-top:0">
-      <div class="shot"><div class="art panel"><img src="img/app/cabin.webp" alt="A small wooden cabin with a round window, a shelf and a striped rug" width="640" height="806" loading="lazy"></div><h3>Your Cabin</h3><p>Make it yours with things from Clem's Shop.</p></div>
-      <div class="shot"><div class="art panel"><img src="img/app/quiet.webp" alt="A rowboat resting on calm water beside a boathouse" width="640" height="806" loading="lazy"></div><h3>A Quiet Minute</h3><p>Breathe with the boat for a minute.</p></div>
-    </div>
-    <ul class="tiles">
-      <li class="panel"><img src="img/app/icon-week.webp" alt="" width="141" height="144" loading="lazy"><h3>Planner</h3><p>Look ahead and put a task on any day.</p></li>
-      <li class="panel"><span class="trio"><img src="img/app/task-make-bed.webp" alt="" loading="lazy"><img src="img/app/task-brush-teeth.webp" alt="" loading="lazy"><img src="img/app/task-coffee.webp" alt="" loading="lazy"></span><h3>Routines</h3><p>Save today's tasks as a Routine, and they come back in one tap.</p></li>
-      <li class="panel"><img src="img/app/icon-crates.webp" alt="" width="192" height="192" loading="lazy"><h3>Smart Stacks</h3><p>Boone learns your preferences to help plan your day. It stays on your phone, and you can turn it off.</p></li>
+  <div class="panel stickers"><div class="sheet"><img src="img/app/sticker-phone-call.webp" alt="" loading="lazy"><img src="img/app/sticker-groceries.webp" alt="" loading="lazy"><img src="img/app/sticker-cooking.webp" alt="" loading="lazy"><img src="img/app/sticker-shower.webp" alt="" loading="lazy"><img src="img/app/sticker-dishes.webp" alt="" loading="lazy"><img src="img/app/sticker-plants.webp" alt="" loading="lazy"><img src="img/app/sticker-laundry.webp" alt="" loading="lazy"><img src="img/app/sticker-evening.webp" alt="" loading="lazy"></div><h3>Stickers Wash Up on the Dock</h3><p>Finish your first task to find one. More appear every 4th day you finish a task.</p></div>
+  <ul class="tiles one">
       <li class="panel"><img src="img/app/widget.webp" alt="" width="340" height="340" loading="lazy"><h3>Home Screen Widget</h3><p>Your next task, with Done and Later right there.</p></li>
-    </ul>
-  </div>
+  </ul>
 </section>
 
 <section class="trust">
@@ -176,8 +174,8 @@
   <p class="fine marks">iPhone is a trademark of Apple Inc. Android is a trademark of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License.</p>
 </footer>
 
-<script src="site.js?v=1798550000"></script>
-<script src="story.js?v=1798550000"></script>
+<script src="site.js?v=1798560000"></script>
+<script src="story.js?v=1798560000"></script>
 <script data-goatcounter="https://boone.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
