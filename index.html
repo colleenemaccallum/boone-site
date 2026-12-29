@@ -83,7 +83,7 @@
   <h2>Plan as Much or as Little as You Like.</h2>
   <p class="lead">Put a task on any day. Start with over 1,000 ready-made tasks, or make your own.</p>
   <div class="shots two">
-    <div class="shot"><div class="art panel"><img src="img/app/chart-steps.webp" alt="Laundry split into five small steps, with buttons for Bigger Steps, Just Right and Tiny Steps" width="700" height="788" loading="lazy"></div><h3>Big Task? Chart Steps</h3><p>It splits a task into small steps, as big or as tiny as you like.</p></div>
+    <div class="shot"><div class="art panel"><img src="img/app/chart-steps.webp" alt="Laundry split into five small steps, with buttons for Bigger Steps, Just Right and Tiny Steps" width="738" height="698" loading="lazy"></div><h3>Big Task? Chart Steps</h3><p>It splits a task into small steps, as big or as tiny as you like.</p></div>
     <div class="shot"><div class="art panel smaller">
       <div class="row"><img src="img/app/task-shower.webp" alt="" width="229" height="240" loading="lazy"><span>Shower</span></div>
       <p class="or">or</p>
@@ -92,14 +92,14 @@
   </div>
   <ul class="tiles three">
       <li class="panel"><span class="trio"><img src="img/app/task-make-bed.webp" alt="" loading="lazy"><img src="img/app/task-brush-teeth.webp" alt="" loading="lazy"><img src="img/app/task-coffee.webp" alt="" loading="lazy"></span><h3>Routines</h3><p>Save today's tasks as a Routine, and they come back in one tap.</p></li>
-      <li class="panel"><img src="img/app/icon-crates.webp" alt="" width="192" height="192" loading="lazy"><h3>Smart Stacks</h3><p>Boone learns what you like and helps plan your day. You can turn it off.</p></li>
+      <li class="panel"><img class="crates" src="img/app/icon-crates.webp" alt="" width="130" height="116" loading="lazy"><h3>Smart Stacks</h3><p>Boone learns your preferences to help plan your day. You can turn it off.</p></li>
       <li class="panel"><img src="img/app/icon-clear.webp" alt="" loading="lazy"><h3>Clear the Decks</h3><p>Type what's on your mind, and it's sorted into tasks for you.</p></li>
   </ul>
 </section>
 
 <section class="alive center" id="harbor">
   <h2>Then There&rsquo;s the Harbor.</h2>
-  <p class="lead">Your planner comes with a dock, and it's linked to your real weather. Snow at your house, snow on the hills. Just add your ZIP code.</p>
+  <p class="lead">Your planner comes with a dock, and its sky matches your real weather. Snow at your house, snow on the hills. Just add your ZIP code.</p>
   <div class="light" role="group" aria-label="Weather and light on the dock"><button data-light="day" aria-pressed="false">Day</button><button data-light="sunset" aria-pressed="true">Sunset</button><button data-light="cloudy" aria-pressed="false">Cloudy</button><button data-light="snow" aria-pressed="false">Snow</button><button data-light="night" aria-pressed="false">Night</button></div>
   <div class="walk" id="walk" tabindex="0" role="region" aria-label="The whole dock, from Clem's Shop to the Ferris wheel. Scroll sideways to walk it."><div class="strip"><img src="img/app/dock-sunset.webp" alt="" width="6335" height="766" loading="lazy" draggable="false"></div></div>
   <p class="walk-hint">Slide sideways to walk the dock.</p>
@@ -111,14 +111,15 @@
     <p>Clem takes it when you check in. Pick from 18 skin tones and 17 hairstyles, plus head coverings, glasses, hearing aids and more. Every look is free.</p>
     <div class="talk"><span class="talk-name">Clem</span><img src="img/app/face-clem.webp" alt="" width="262" height="266"><p>Say cheese and clams.</p></div>
     <button class="btn" id="next-photo">Next, Please</button>
+    <span class="sr" id="photo-said" aria-live="polite"></span>
   </div>
-  <div class="passport panel"><img id="photo-img" src="img/app/passport-1.webp" alt="A Passport cover with a drawn photo, a name, a home port and a ship name" width="900" height="703" loading="lazy"></div>
+  <div class="passport panel"><img id="photo-img" src="img/app/passport-1.webp" alt="A Passport cover with a drawn photo, a name, a home port and a ship name" width="900" height="726" loading="lazy"></div>
 </section>
 
 <section class="wrap center" id="extras">
   <h2>And the Little Extras.</h2>
   <div class="shots">
-    <div class="shot"><div class="art panel"><img src="img/app/shop.webp" alt="Clem behind the counter of his shop, with a sticker chart on the wall" width="700" height="787" loading="lazy"></div><h3>Clem&rsquo;s Shop</h3><p>Finish a task, earn shells, and spend them here. Shells are never for sale.</p></div>
+    <div class="shot"><div class="art panel"><img src="img/app/shop.webp" alt="Clem behind the counter of his shop, with a sticker chart on the wall" width="640" height="806" loading="lazy"></div><h3>Clem&rsquo;s Shop</h3><p>Finish a task, earn shells, and spend them here. Shells are never for sale.</p></div>
     <div class="shot"><div class="art panel"><img src="img/app/cabin.webp" alt="A small wooden cabin with a round window, a shelf and a striped rug" width="640" height="806" loading="lazy"></div><h3>Your Cabin</h3><p>Make it yours with things from Clem's Shop.</p></div>
     <div class="shot"><div class="art panel"><img src="img/app/quiet.webp" alt="A rowboat resting on calm water beside a boathouse" width="640" height="806" loading="lazy"></div><h3>A Quiet Minute</h3><p>Breathe with the boat for a minute.</p></div>
   </div>
@@ -130,7 +131,8 @@
 
 <section class="trust">
   <p class="promise">Boone will never charge you for having a hard week.</p>
-  <p class="for-anyone">No account. Your tasks stay on your phone. No ads.</p>
+  <p class="for-anyone">No account. No ads. Your tasks are saved on your phone.</p>
+  <p class="helper">Chart Steps and Clear the Decks use an AI helper. It only sees what you give it.</p>
 </section>
 
 <section class="join" id="crew">
