@@ -21,6 +21,7 @@ const CREW = [
 
 const pick = document.getElementById('crew-pick');
 const card = document.getElementById('crew-card');
+card.tabIndex = -1;
 
 function showMate(mate) {
   pick.querySelectorAll('[role=tab]').forEach((tab) => tab.setAttribute('aria-selected', String(tab.dataset.key === mate.key)));
@@ -47,7 +48,7 @@ function talkThrough(mate, box, index) {
   box.innerHTML = `<div class="talk"><span class="talk-name">${mate.name}</span><img src="img/app/face-${mate.key}.webp" alt=""><p>${line.words}</p>${go}</div>`;
   box.querySelector('.talk-go')?.addEventListener('click', () => {
     talkThrough(mate, box, index + 1);
-    box.querySelector('.talk-go')?.focus({ preventScroll: true });
+    (box.querySelector('.talk-go') ?? card).focus({ preventScroll: true });
   });
   if (!line.replies) return;
   const replies = document.createElement('div');
@@ -56,7 +57,10 @@ function talkThrough(mate, box, index) {
     const reply = document.createElement('button');
     reply.className = 'btn';
     reply.textContent = words;
-    reply.addEventListener('click', () => talkThrough(mate, box, index + 1));
+    reply.addEventListener('click', () => {
+      talkThrough(mate, box, index + 1);
+      card.focus({ preventScroll: true });
+    });
     replies.appendChild(reply);
   }
   box.appendChild(replies);
@@ -65,11 +69,21 @@ function talkThrough(mate, box, index) {
 for (const mate of CREW) {
   const tab = document.createElement('button');
   tab.setAttribute('role', 'tab');
+  tab.setAttribute('aria-controls', 'crew-card');
   tab.dataset.key = mate.key;
   tab.innerHTML = `<img src="img/app/face-${mate.key}.webp" alt="" loading="lazy"><span>${mate.name}</span>`;
   tab.addEventListener('click', () => showMate(mate));
   pick.appendChild(tab);
 }
+// Left and right arrows move along the crew, as tabs should.
+pick.addEventListener('keydown', (event) => {
+  const step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+  if (!step) return;
+  const tabs = [...pick.children];
+  const next = tabs[(tabs.indexOf(document.activeElement) + step + tabs.length) % tabs.length];
+  next.focus();
+  next.click();
+});
 showMate(CREW[0]);
 
 // Passport photos: six made in the app, one after another.
@@ -94,7 +108,7 @@ for (const button of lights) {
     for (const other of lights) other.setAttribute('aria-pressed', String(other === button));
   });
 }
-walk.scrollLeft = walk.scrollWidth * 0.55; // Opens by the bell rock, with dock to see both ways.
+walk.scrollLeft = walk.scrollWidth * 0.23 - walk.clientWidth / 2; // Opens on Boone lighting the lantern by his cabin.
 let grab = null;
 walk.addEventListener('pointerdown', (event) => {
   if (event.pointerType !== 'mouse') return;

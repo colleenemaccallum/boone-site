@@ -19,8 +19,8 @@
 <link rel="icon" href="favicon.png">
 <link rel="preload" href="fonts/fraunces-soft.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/app/hero-dock.webp" as="image">
-<link rel="stylesheet" href="fonts.css?v=1798500000">
-<link rel="stylesheet" href="site.css?v=1798500000">
+<link rel="stylesheet" href="fonts.css?v=1798550000">
+<link rel="stylesheet" href="site.css?v=1798550000">
 <script type="application/ld+json">
 [
  {
@@ -78,11 +78,12 @@
 </section>
 </div>
 
+<main>
 <section class="wrap center" id="crew-talk">
   <h2>Meet the Crew.</h2>
   <p class="lead">Tap someone to say hello.</p>
   <div class="crew-pick" role="tablist" aria-label="The crew" id="crew-pick"></div>
-  <div class="crew-card panel" id="crew-card" role="tabpanel" aria-live="polite"></div>
+  <div class="crew-card panel" id="crew-card" role="tabpanel" aria-label="About this crew member" aria-live="polite"></div>
 </section>
 
 <section class="wrap photo" id="photo">
@@ -98,13 +99,13 @@
 <section class="wrap center" id="how">
   <h2>Your Tasks.</h2>
   <div class="shots">
-    <div class="shot"><div class="art panel"><img src="img/app/chart-steps.webp" alt="Fold Laundry split into five steps, with buttons for Bigger Steps, Just Right and Tiny Steps" width="700" height="801" loading="lazy"></div><h3>Big Task? Chart Steps.</h3><p>It splits a task into small steps, as big or as tiny as you like.</p></div>
+    <div class="shot"><div class="art panel"><img src="img/app/chart-steps.webp" alt="Laundry split into five small steps, with buttons for Bigger Steps, Just Right and Tiny Steps" width="700" height="788" loading="lazy"></div><h3>Big Task? Chart Steps</h3><p>It splits a task into small steps, as big or as tiny as you like.</p></div>
     <div class="shot"><div class="art panel smaller">
       <div class="row"><img src="img/app/task-shower.webp" alt="" width="229" height="240" loading="lazy"><span>Shower</span></div>
       <p class="or">or</p>
       <div class="row picked"><img src="img/app/task-put-on-clean-clothes.webp" alt="" width="240" height="234" loading="lazy"><span>Wipes and Fresh Clothes<small>Counts as Shower</small></span></div>
-    </div><h3>Hard Day? Go Smaller.</h3><p>Some everyday tasks, like Shower, have a smaller version that still counts.</p></div>
-    <div class="shot"><div class="art panel"><img src="img/app/shop.webp" alt="Clem behind the counter of his shop, with a sticker chart on the wall" width="700" height="787" loading="lazy"></div><h3>Finish a Task, Earn Shells.</h3><p>Spend them at Clem's Shop on things for your cabin. Shells are never for sale.</p></div>
+    </div><h3>Hard Day? Go Smaller</h3><p>Some everyday tasks, like Shower, have a smaller version that still counts.</p></div>
+    <div class="shot"><div class="art panel"><img src="img/app/shop.webp" alt="Clem behind the counter of his shop, with a sticker chart on the wall" width="700" height="787" loading="lazy"></div><h3>Finish a Task, Earn Shells</h3><p>Spend them at Clem's Shop on things for your cabin. Shells are never for sale.</p></div>
   </div>
   <p class="note">Over 1,200 ready-made tasks, or make your own. Or type what's on your mind into Clear the Decks, and it's sorted into tasks for you.</p>
 </section>
@@ -117,12 +118,13 @@
   <p class="walk-hint">Slide sideways to walk the dock.</p>
   <div class="wrap" style="padding-bottom:0">
     <div class="shots two" style="margin-top:0">
-      <div class="shot"><div class="art panel"><img src="img/app/cabin.webp" alt="A small cabin with a patchwork bed, a round window and a lighthouse picture" width="640" height="920" loading="lazy"></div><h3>Your Cabin</h3><p>Place what you bring home from Clem's Shop.</p></div>
-      <div class="shot"><div class="art panel"><img src="img/app/quiet.webp" alt="A rowboat resting on calm water beside a boathouse" width="640" height="920" loading="lazy"></div><h3>A Quiet Minute</h3><p>Breathe with the boat for a minute.</p></div>
+      <div class="shot"><div class="art panel"><img src="img/app/cabin.webp" alt="A small wooden cabin with a round window, a shelf and a striped rug" width="640" height="806" loading="lazy"></div><h3>Your Cabin</h3><p>Make it yours with things from Clem's Shop.</p></div>
+      <div class="shot"><div class="art panel"><img src="img/app/quiet.webp" alt="A rowboat resting on calm water beside a boathouse" width="640" height="806" loading="lazy"></div><h3>A Quiet Minute</h3><p>Breathe with the boat for a minute.</p></div>
     </div>
     <ul class="tiles">
-      <li class="panel"><img src="img/app/icon-today.webp" alt="" width="138" height="144" loading="lazy"><h3>Smart Stacks</h3><p>Boone learns your preferences to help plan your day. It stays on your phone, and you can turn it off.</p></li>
-      <li class="panel"><img src="img/app/icon-week.webp" alt="" width="141" height="144" loading="lazy"><h3>Routines</h3><p>Save today's tasks as a Routine, and they come back in one tap.</p></li>
+      <li class="panel"><img src="img/app/icon-week.webp" alt="" width="141" height="144" loading="lazy"><h3>Planner</h3><p>Look ahead and put a task on any day.</p></li>
+      <li class="panel"><span class="trio"><img src="img/app/task-make-bed.webp" alt="" loading="lazy"><img src="img/app/task-brush-teeth.webp" alt="" loading="lazy"><img src="img/app/task-coffee.webp" alt="" loading="lazy"></span><h3>Routines</h3><p>Save today's tasks as a Routine, and they come back in one tap.</p></li>
+      <li class="panel"><img src="img/app/icon-crates.webp" alt="" width="192" height="192" loading="lazy"><h3>Smart Stacks</h3><p>Boone learns your preferences to help plan your day. It stays on your phone, and you can turn it off.</p></li>
       <li class="panel"><img src="img/app/widget.webp" alt="" width="340" height="340" loading="lazy"><h3>Home Screen Widget</h3><p>Your next task, with Done and Later right there.</p></li>
     </ul>
   </div>
@@ -158,6 +160,8 @@
   </div>
 </section>
 
+</main>
+
 <footer>
   <nav>
     <a href="/support.html">Help</a>
@@ -172,8 +176,8 @@
   <p class="fine marks">iPhone is a trademark of Apple Inc. Android is a trademark of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License.</p>
 </footer>
 
-<script src="site.js?v=1798500000"></script>
-<script src="story.js?v=1798500000"></script>
+<script src="site.js?v=1798550000"></script>
+<script src="story.js?v=1798550000"></script>
 <script data-goatcounter="https://boone.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
