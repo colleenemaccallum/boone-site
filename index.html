@@ -17,10 +17,10 @@
 <meta name="twitter:description" content="A free, cozy to-do list for your phone. Each task has its own picture. Plan your day, and break big tasks into small steps.">
 <meta name="twitter:image" content="https://getboone.app/img/share.png">
 <link rel="icon" href="favicon.png">
-<link rel="preload" href="fonts/7b114e24f7.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="fonts.css?v=1791385613">
-<link rel="stylesheet" href="site.css?v=1794000000">
-<link rel="stylesheet" href="shine.css?v=1793077776">
+<link rel="preload" href="fonts/fraunces-soft.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/app/hero-dock.webp" as="image">
+<link rel="stylesheet" href="fonts.css?v=1798550000">
+<link rel="stylesheet" href="site.css?v=1798550000">
 <script type="application/ld+json">
 [
  {
@@ -58,155 +58,126 @@
 ]
 </script>
 </head>
-<body data-c="root">
+<body>
 
-<header data-e="e1" data-c="e1" class="top">
-  <a data-e="e2" class="brand" href="#"><img src="img/ship-wheel.svg" alt="" width="36" height="36"><img class="wordmark" src="img/boone-wordmark.svg" alt="Boone" width="96" height="31"></a>
-  <a data-e="e3" class="top-link" id="top-link" href="#crew">Launch News</a>
+<div class="harbor-top">
+<header class="top">
+  <a class="brand" href="#"><img src="img/app/wheel.webp" alt="" width="40" height="40">Boone</a>
+  <a class="top-link" id="top-link" href="#crew">Launch News</a>
 </header>
-
-<section data-e="e4" data-c="e4" class="hero">
-  <div data-e="e5" data-c="e5" class="hero-words">
-    <h1 data-e="e6">A Cozy Harbor for Your To-Dos.</h1>
-    <p data-e="e7" class="sub">One task at a time. Miss a day? It's all good here.</p>
-    <div data-e="e8" data-c="e8" class="actions">
-      <a data-e="e9" class="store" href="/test.html" data-goatcounter-click="tap-help-test"><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="14" height="26" rx="3.5"/><path d="M14 7h4"/></svg><span>Help Test on iPhone</span></a>
-      <a data-e="e10" class="store soon" href="#crew" aria-label="Android, coming soon. Get launch news."><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M4 24a12 12 0 0 1 24 0z"/><path stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M9 10.5 6.5 6.5M23 10.5l2.5-4"/><circle cx="11" cy="18.5" r="1.7" fill="#fff"/><circle cx="21" cy="18.5" r="1.7" fill="#fff"/></svg><span>Android</span><span class="soon-tape" aria-hidden="true">Coming Soon</span></a>
+<section class="hero">
+  <div class="hero-words">
+    <h1>A Cozy Harbor for Your To-Dos.</h1>
+    <p class="sub">One task at a time. Miss a day? It's all good here.</p>
+    <div class="actions">
+      <a class="store" href="/test.html" data-goatcounter-click="tap-help-test"><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="14" height="26" rx="3.5"/><path d="M14 7h4"/></svg><span>Help Test on iPhone</span></a>
+      <a class="store soon" href="#crew" aria-label="Android, coming soon. Get launch news."><svg aria-hidden="true" viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M4 24a12 12 0 0 1 24 0z"/><path stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M9 10.5 6.5 6.5M23 10.5l2.5-4"/><circle cx="11" cy="18.5" r="1.7" fill="#fff"/><circle cx="21" cy="18.5" r="1.7" fill="#fff"/></svg><span>Android Coming Soon</span></a>
     </div>
   </div>
-  <div class="harbor-wrap" hidden>
-    <div class="harbor" id="harbor-window" aria-label="Boone's dock. Try a few tasks." role="region">
-      <img class="scene" id="scene" src="img/harbor/h14.webp?v=3" alt="" width="840" height="1440" fetchpriority="high">
-      <div class="sky" id="sky" aria-hidden="true"></div>
-      <div class="deck" id="deck" aria-live="polite"></div>
-      <div class="ports">
-        <button class="port" id="port-later" style="--x:2.62%;--y:22.92%;--w:24.05%" aria-label="Later"><img src="img/harbor/btn-later-day.webp?v=3" alt="" width="202" height="196"></button>
-        <button class="port" id="port-done" style="--x:74.29%;--y:23.19%;--w:22.38%" aria-label="Done"><img src="img/harbor/btn-done-day.webp?v=3" alt="" width="188" height="184"></button>
-        <button class="port" id="port-time" style="--x:3.81%;--y:41.67%;--w:22.14%" aria-label="Time"><img src="img/harbor/btn-time-day.webp?v=3" alt="" width="186" height="180"></button>
-        <button class="port" id="port-steps" style="--x:74.29%;--y:41.67%;--w:22.14%" aria-label="Steps"><img src="img/harbor/btn-steps-day.webp?v=3" alt="" width="186" height="180"></button>
-      </div>
-      <button class="boone-spot" id="boone-spot" aria-label="Boone"></button>
-      <button class="look-up" id="look-up" hidden>Look up tonight.</button>
-      <div class="undo-note" id="undo-note" hidden><i id="undo-word">Done</i><button id="undo">Undo</button></div>
-      <div class="talk" id="talk" hidden><span class="talk-name" id="talk-name">Boone</span><p id="talk-words"></p><button class="talk-go" id="talk-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
-    </div>
-    <div class="day-bar">
-      <p class="day-label"><b>Boone&rsquo;s Day</b> <span id="pose-line">He catches about one fish. Keith gets most of it.</span></p>
-      <div class="hours" id="hours" role="group" aria-label="Pick an hour on the dock"></div>
-      <button class="still" id="still" aria-pressed="false">Still the Harbor</button>
-    </div>
-  </div>
+  <div class="phone"><img src="img/app/today.webp" alt="Boone's Today page: Boone on his dock over a short list of tasks for morning, afternoon and evening" width="640" height="1387" fetchpriority="high"></div>
 </section>
+</div>
 
-<section class="arrival" id="arrival" hidden>
-  <div class="arrival-words">
-    <h2>A Letter Found You.</h2>
-    <p>A letter brought you here. Nobody signed it.</p>
-    <button class="btn" id="open-letter">Open</button>
-    <a class="btn soft" id="set-sail" href="#crew-talk" hidden>Set Sail</a>
-  </div>
-  <figure class="letter-room" id="letter-room">
-    <img class="room shut" src="img/arrival/envelope-room.webp" alt="A sealed envelope marked For You, on a windowsill at sunset" width="720" height="900" loading="lazy">
-    <img class="room open" src="img/arrival/letter-open-room.webp" alt="" width="720" height="900" loading="lazy">
-    <figcaption class="sr" id="letter-text" hidden>There's a harbor where the water rests between tides. Nobody hurries there. A walrus keeps the dock. He'll catch your rope. Room in the loft. Lantern's on.</figcaption>
-  </figure>
-</section>
-
-<section class="crew-talk" id="crew-talk">
+<main>
+<section class="wrap center" id="crew-talk">
   <h2>Meet the Crew.</h2>
-  <p class="crew-sub">Tap someone to say hello.</p>
+  <p class="lead">Tap someone to say hello.</p>
   <div class="crew-pick" role="tablist" aria-label="The crew" id="crew-pick"></div>
-  <div class="crew-card" id="crew-card" role="tabpanel" aria-live="polite"></div>
+  <div class="crew-card panel" id="crew-card" role="tabpanel" aria-label="About this crew member" aria-live="polite"></div>
 </section>
 
-<section class="sketch" id="sketch">
-  <div class="sketch-words">
-    <h2>Clem Sketches You.</h2>
-    <p>At check-in, Clem draws you for your Passport. Pick from 18 skin tones and 17 hairstyles, plus head coverings, glasses, hearing aids and more. Every look is free.</p>
-    <div class="talk inline"><span class="talk-name">Clem</span><p id="clem-words">Three quick picks, then I&rsquo;ll sketch you.</p></div>
-    <button class="btn" id="sketch-another">Sketch Another</button>
+<section class="wrap photo" id="photo">
+  <div>
+    <h2>Your Passport Photo.</h2>
+    <p>Clem takes it when you check in. Pick from 18 skin tones and 17 hairstyles, plus head coverings, glasses, hearing aids and more. Every look is free.</p>
+    <div class="talk"><span class="talk-name">Clem</span><img src="img/app/face-clem.webp" alt="" width="262" height="266"><p>Say cheese and clams.</p></div>
+    <button class="btn" id="next-photo">Next, Please</button>
   </div>
-  <div class="passport" aria-label="A Passport page with a sketch from Clem" role="img">
-    <div class="pp-page">
-      <div class="pp-photo"><img id="sketch-img" src="img/sketch/s1.webp" alt="" width="360" height="419" loading="lazy"></div>
-      <dl class="pp-fields">
-        <div><dt>Name</dt><dd>You</dd></div>
-        <div><dt>Ship Name</dt><dd>The Steady Kettle</dd></div>
-        <div><dt>Crew Since</dt><dd id="crew-since">Today</dd></div>
-      </dl>
-      <span class="stamp" aria-hidden="true">Arrived</span>
-    </div>
-  </div>
+  <div class="passport panel"><img id="photo-img" src="img/app/passport-1.webp" alt="A Passport cover with a drawn photo, a name, a home port and a ship name" width="900" height="703" loading="lazy"></div>
 </section>
 
-<section class="how" id="how">
+<section class="wrap center" id="how">
   <h2>Your Tasks.</h2>
   <div class="shots">
-    <div class="shot"><div class="art art-steps" role="img" aria-label="The Shower task split into three small steps"><div class="tcard "><img src="img/cards/shower.webp" alt="" width="288" height="288" loading="lazy"><b>Shower</b></div><ul class="steplist"><li><img src="img/cards/step-put-a-towel-and-clean-clothes-nearby.webp" alt="" width="288" height="288" loading="lazy">Set Out a Towel</li><li><img src="img/cards/step-wash-your-hair.webp" alt="" width="288" height="288" loading="lazy">Wash Your Hair</li><li><img src="img/cards/step-wash-your-body.webp" alt="" width="288" height="288" loading="lazy">Wash Your Body</li></ul></div><h3>Big Task? Chart Steps.</h3><p>It splits a task into small steps, each with a picture.</p></div>
-    <div class="shot"><div class="art art-hard" role="img" aria-label="The Shower task with a smaller version, Wipes and Fresh Clothes, that counts as a shower"><div class="tcard behind"><img src="img/cards/shower.webp" alt="" width="288" height="288" loading="lazy"><b>Shower</b></div><div class="tcard front"><img src="img/cards/put-on-clean-clothes.webp" alt="" width="288" height="288" loading="lazy"><b>Wipes and Fresh Clothes</b><span class="counts">Counts as Shower</span></div></div><h3>Hard Day? Go Smaller.</h3><p>Some everyday tasks, like Shower, have a smaller version that still counts.</p></div>
-    <div class="shot"><div class="art art-edges" role="img" aria-label="Three tasks with Silver, Gold and Holo edges"><div class="tcard silver"><img src="img/cards/coffee.webp" alt="" width="288" height="288" loading="lazy"><b>Coffee</b><span class="edge-tag">Silver</span></div><div class="tcard gold"><img src="img/cards/water-plants.webp" alt="" width="288" height="288" loading="lazy"><b>Water Plants</b><span class="edge-tag">Gold</span></div><div class="tcard holo"><img src="img/cards/wash-dishes.webp" alt="" width="288" height="288" loading="lazy"><b>Wash Dishes</b><span class="edge-tag">Holo</span></div></div><h3>Your Binder Fills Up.</h3><p>Tasks you keep doing earn shiny edges that never fade.</p></div>
+    <div class="shot"><div class="art panel"><img src="img/app/chart-steps.webp" alt="Laundry split into five small steps, with buttons for Bigger Steps, Just Right and Tiny Steps" width="700" height="788" loading="lazy"></div><h3>Big Task? Chart Steps</h3><p>It splits a task into small steps, as big or as tiny as you like.</p></div>
+    <div class="shot"><div class="art panel smaller">
+      <div class="row"><img src="img/app/task-shower.webp" alt="" width="229" height="240" loading="lazy"><span>Shower</span></div>
+      <p class="or">or</p>
+      <div class="row picked"><img src="img/app/task-put-on-clean-clothes.webp" alt="" width="240" height="234" loading="lazy"><span>Wipes and Fresh Clothes<small>Counts as Shower</small></span></div>
+    </div><h3>Hard Day? Go Smaller</h3><p>Some everyday tasks, like Shower, have a smaller version that still counts.</p></div>
+    <div class="shot"><div class="art panel"><img src="img/app/shop.webp" alt="Clem behind the counter of his shop, with a sticker chart on the wall" width="700" height="787" loading="lazy"></div><h3>Finish a Task, Earn Shells</h3><p>Spend them at Clem's Shop on things for your cabin. Shells are never for sale.</p></div>
   </div>
-  <p class="swipe-hint" aria-hidden="true">Swipe for more</p>
-  <p class="how-note">Over 1,200 ready-made tasks, or make your own. Or type what's on your mind into Clear the Decks, and it's sorted into tasks for you.</p>
+  <p class="note">Over 1,000 ready-made tasks, or make your own. Or type what's on your mind into Clear the Decks, and it's sorted into tasks for you.</p>
 </section>
-<section class="alive" id="harbor">
+
+<section class="alive center" id="harbor">
   <h2>A Harbor That&rsquo;s Alive.</h2>
-  <ul class="tiles">
-    <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg><h3>Your Sky</h3><p>Add your ZIP code and night falls on the harbor at your real sunset. Your weather is coming soon.</p><p class="moon-now" id="moon-now"></p></li>
-    <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17.75l-6.17 3.24 1.18-6.87-5-4.86 6.9-1 3.09-6.26 3.09 6.26 6.9 1-5 4.86 1.18 6.87z"/></svg><h3>Shooting Stars</h3><p>Some nights a note on the dock says &ldquo;Look up tonight.&rdquo; It&rsquo;s worth it.</p></li>
-    <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l8 4-8 4-8-4z"/><path d="M4 12l8 4 8-4"/><path d="M4 16l8 4 8-4"/></svg><h3>Smart Stacks</h3><p>Boone learns your preferences to help plan your day. It stays on your phone, and you can turn it off.</p></li>
-    <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg><h3>Routines</h3><p>Save today's tasks as a Routine, and they come back in one tap.</p></li>
-  </ul>
-</section>
-<section data-e="e54" data-c="e54" class="trust">
-  <p data-e="e117" class="promise">Boone will never charge you for having a hard week.</p>
-  <p data-e="e92" class="for-anyone">No account. Your tasks stay on your phone. No ads.</p>
-</section>
-<section data-e="e55" data-c="e55" class="crew" id="crew">
-  <div data-e="e56" data-c="e56" class="paper">
-    <span data-e="e57" class="tape"></span>
-    <img data-e="e58" class="crew-boone" src="img/boone-hello.webp" alt="" width="360" height="360" loading="lazy">
-    <h2 data-e="e59">Join the Crew.</h2>
-    <div data-e="e60" data-c="e60" id="test-ask">
-      <ul data-e="e61" class="chips crew-facts"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>iPhone</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>10 min a day</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>2 weeks</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Free</li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>18+ in the US</li></ul>
-      <a data-e="e62" class="btn" href="/test.html">Help Test Boone</a>
-      <hr data-e="e63">
+  <p class="lead">Add your ZIP code and the dock gets your own sunrise, sunset and weather.</p>
+  <div class="light" role="group" aria-label="Day or night on the dock"><button data-light="day" aria-pressed="false">Day</button><button data-light="night" aria-pressed="true">Night</button></div>
+  <div class="walk" id="walk" tabindex="0" role="region" aria-label="The whole dock, from Clem's Shop to the Ferris wheel. Scroll sideways to walk it."><div class="strip"><img src="img/app/dock-day.webp" alt="" width="6948" height="721" loading="lazy" draggable="false"><img class="night" src="img/app/dock-night.webp" alt="" width="6948" height="721" loading="lazy" draggable="false"></div></div>
+  <p class="walk-hint">Slide sideways to walk the dock.</p>
+  <div class="wrap" style="padding-bottom:0">
+    <div class="shots two" style="margin-top:0">
+      <div class="shot"><div class="art panel"><img src="img/app/cabin.webp" alt="A small wooden cabin with a round window, a shelf and a striped rug" width="640" height="806" loading="lazy"></div><h3>Your Cabin</h3><p>Make it yours with things from Clem's Shop.</p></div>
+      <div class="shot"><div class="art panel"><img src="img/app/quiet.webp" alt="A rowboat resting on calm water beside a boathouse" width="640" height="806" loading="lazy"></div><h3>A Quiet Minute</h3><p>Breathe with the boat for a minute.</p></div>
     </div>
-    <p data-e="e64" class="form-label">A few short notes, then at most one a month.</p>
-    <form data-e="e65" class="signup" id="signup" method="post" action="https://app.kit.com/forms/10005040/subscriptions">
+    <ul class="tiles">
+      <li class="panel"><img src="img/app/icon-week.webp" alt="" width="141" height="144" loading="lazy"><h3>Planner</h3><p>Look ahead and put a task on any day.</p></li>
+      <li class="panel"><span class="trio"><img src="img/app/task-make-bed.webp" alt="" loading="lazy"><img src="img/app/task-brush-teeth.webp" alt="" loading="lazy"><img src="img/app/task-coffee.webp" alt="" loading="lazy"></span><h3>Routines</h3><p>Save today's tasks as a Routine, and they come back in one tap.</p></li>
+      <li class="panel"><img src="img/app/icon-crates.webp" alt="" width="192" height="192" loading="lazy"><h3>Smart Stacks</h3><p>Boone learns your preferences to help plan your day. It stays on your phone, and you can turn it off.</p></li>
+      <li class="panel"><img src="img/app/widget.webp" alt="" width="340" height="340" loading="lazy"><h3>Home Screen Widget</h3><p>Your next task, with Done and Later right there.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="trust">
+  <p class="promise">Boone will never charge you for having a hard week.</p>
+  <p class="for-anyone">No account. Your tasks stay on your phone. No ads.</p>
+</section>
+
+<section class="join" id="crew">
+  <div class="paper">
+    <img class="crew-boone" src="img/app/pose-boone.webp" alt="" width="265" height="420" loading="lazy">
+    <h2>Join the Crew.</h2>
+    <div id="test-ask">
+      <ul class="chips crew-facts"><li>iPhone</li><li>10 min a day</li><li>2 weeks</li><li>Free</li><li>18+ in the US</li></ul>
+      <a class="btn" href="/test.html">Help Test Boone</a>
+      <hr>
+    </div>
+    <p class="form-label">A few short notes, then at most one a month.</p>
+    <form class="signup" id="signup" method="post" action="https://app.kit.com/forms/10005040/subscriptions">
       <label for="email" class="sr">Email</label>
       <input id="email" name="email_address" type="email" placeholder="you@example.com" autocomplete="email" required>
       <button class="btn" type="submit" data-goatcounter-click="tap-keep-me-posted">Keep Me Posted</button>
     </form>
-    <hr data-e="e87" class="insta-rule">
-    <a data-e="e84" class="follow" id="follow" href="https://www.instagram.com/boone.app/" rel="noopener"><img src="img/camera.png" alt="" width="104" height="75" loading="lazy"><span class="follow-words"><i>Follow along</i><b>@boone.app</b></span></a>
-    <p data-e="e89" class="signup-failed" id="signup-failed" hidden>That didn't go through. Please try again, or email <a href="mailto:support@getboone.app">support@getboone.app</a>.</p>
-    <div data-e="e66" data-c="e66" class="thanks" id="thanks" hidden>
-      <b data-e="e67">You're on the list.</b>
-      <p data-e="e68">Your first email is on its way.</p>
-      <p data-e="e69">Meanwhile, Boone is on Instagram: <a href="https://www.instagram.com/boone.app/">@boone.app</a></p>
+    <p class="signup-failed" id="signup-failed" hidden>That didn't go through. Please try again, or email <a href="mailto:support@getboone.app">support@getboone.app</a>.</p>
+    <div class="thanks" id="thanks" hidden>
+      <b>You're on the list.</b>
+      <p>Your first email is on its way.</p>
     </div>
+    <hr>
+    <a class="insta" href="https://www.instagram.com/boone.app/" rel="noopener">Follow along: @boone.app</a>
   </div>
 </section>
 
-<footer data-e="e72" data-c="e72">
-  <nav data-e="e73" data-c="e73">
-    <a data-e="e74" href="/support.html">Help</a>
-    <a data-e="e75" href="/privacy.html">Privacy</a>
-    <a data-e="e76" href="/terms.html">Terms</a>
-    <a data-e="e93" href="/health-data.html">Consumer Health Data</a>
-    <a data-e="e77" href="https://www.instagram.com/boone.app/">Instagram</a>
-    <a data-e="e85" href="https://ko-fi.com/getboone" rel="noopener">Support Boone</a>
-    <a data-e="e78" href="mailto:support@getboone.app">support@getboone.app</a>
+</main>
+
+<footer>
+  <nav>
+    <a href="/support.html">Help</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/health-data.html">Consumer Health Data</a>
+    <a href="https://www.instagram.com/boone.app/">Instagram</a>
+    <a href="https://ko-fi.com/getboone" rel="noopener">Support Boone</a>
+    <a href="mailto:support@getboone.app">support@getboone.app</a>
   </nav>
-  <p data-e="e79" class="fine">&copy; 2026 Boone</p>
-  <p data-e="e86" class="fine marks">iPhone is a trademark of Apple Inc. Android is a trademark of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License.</p>
+  <p class="fine">&copy; 2026 Boone</p>
+  <p class="fine marks">iPhone is a trademark of Apple Inc. Android is a trademark of Google LLC. The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License.</p>
 </footer>
 
-<script data-e="e80" src="site.js?v=1793077776"></script>
-<script src="harbor.js?v=1793103314"></script>
-<script src="deck.js?v=1793077776"></script>
-<script src="story.js?v=1793077776"></script>
+<script src="site.js?v=1798550000"></script>
+<script src="story.js?v=1798550000"></script>
 <script data-goatcounter="https://boone.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
